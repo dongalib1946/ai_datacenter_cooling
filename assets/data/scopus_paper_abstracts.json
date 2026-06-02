@@ -1,0 +1,91 @@
+[
+  {
+    "key": "waste_biomass_adsorption_cooling",
+    "target_title": "Optimal Utilization of Waste Biomass for the Development of Minimal Emission Sustainable Cooling Systems",
+    "matched": true,
+    "tried_titles": [
+      "Optimal Utilization of Waste Biomass for the Development of Minimal Emission Sustainable Cooling Systems"
+    ],
+    "eid": "2-s2.0-85207574317",
+    "doi": "10.1002/9781394189953.ch3",
+    "title": "Optimal Utilization of Waste Biomass for the Development of Minimal Emission Sustainable Cooling Systems",
+    "year": "2024",
+    "source": "Advancements in Non Conventional Cooling and Thermal Storage Strategies",
+    "citedby_count": "12",
+    "creator": "Islam A.",
+    "abstract": "Nowadays, people's lives are unimaginable without a cooling system. Human comfort, food preservation, data centers, automobile engines and interiors, aircraft, electronic chips, transportation of perishable goods, industrial productions, medicines storage, and health equipment require continuous cooling to function reliably and efficiently. The future generation of cooling systems is thought to be adsorption based due to their minimal electricity consumption and negligible emission of greenhouse gases (GHGs). The heart of an adsorption cooling system (ACS) is the thermally driven adsorption bed that is filled with porous adsorbent material. In this study, the synthesis technique of highly microporous activated carbons (ACs) from waste mangroves and waste palm trunks will be elucidated. Besides, the adsorption characteristics, thermodynamic properties, and environmental impact of these ACs will be assessed. A high-precision thermogravimetric analyzer (TGA) apparatus was employed to measure adsorption isotherms at 30, 50, 70, and 90â€‰°C. Experimental data of the best sample exhibits an extremely high uptake (2.677â€‰kg/kg) of R32, which is remarkably high for an HFC/AC pair. Experimentally obtained isotherm data were correlated with well-known Dubinin–Astakhov (DA) and Tóth models with an acceptable error margin. Thermodynamic analysis and environmental assessment of the ACs were also performed. The results show their great potential to build an energy-efficient and environmentally benign ACS."
+  },
+  {
+    "key": "ai_driven_energy_profile",
+    "target_title": "AI-Driven Data Center Energy Profile, Power Quality, Sustainable Siting, and Energy Management: A Comprehensive Survey",
+    "matched": false,
+    "tried_titles": [
+      "AI-Driven Data Center Energy Profile, Power Quality, Sustainable Siting, and Energy Management: A Comprehensive Survey"
+    ],
+    "error": "Result set was empty"
+  },
+  {
+    "key": "direct_to_silicon_cowos",
+    "target_title": "Direct-to-Silicon Liquid Cooling Integrated on CoWoS Platform",
+    "matched": true,
+    "tried_titles": [
+      "Direct-to-Silicon Liquid Cooling Integrated on CoWoS Platform"
+    ],
+    "eid": "2-s2.0-105010650879",
+    "doi": "10.1109/ECTC51687.2025.00131",
+    "title": "Direct-to-Silicon Liquid Cooling Integrated on Cowos® Platform",
+    "year": "2025",
+    "source": "Proceedings Electronic Components and Technology Conference",
+    "citedby_count": "4",
+    "creator": "Lien Y.J.",
+    "abstract": "Direct-to-silicon liquid cooling has shown promise in managing high power and high power densities driven by 2.5D/3D advanced packaging for HPC/AI applications. In this work, a silicon-based liquid cooling solution, Si-integrated micro cooler (IMC-Si), was demonstrated on a 3.3X-reticle CoWoS®-R package. The integration required minimal modifications to the existing CoWoS® process flow. A warpage-tolerant sealant was dispensed between the silicon logic dies and the liquid manifold lid to form leak-proof plenums for direct liquid cooling. The integrated system can dissipate uniform power up to 3.4 kW(2.5 W/mm2 on 1.6X-reticle SoCs) at a flow rate of 10 LPM using 40 °C water as coolant. A critical water leak rate of 115 cc/year (4.4 x 10-6 Pa·m3/s in helium leak rate), derived from a typical data center environment, was employed to assess the sealant's robustness and reliability. Experimental results showed that the integrated system passed stressing tests, including multiple reflows (3 cycles), TCG (2000 cycles) and HTS (150 °C for 1000 hours), with helium leak rates at least an order of magnitude below the critical leak rate. Additionally, an accelerated liquid immersion test (150 °C and 4.8 bar pressure) was conducted to evaluate the sealant's resilience to liquid leakage. CoWoS® integrated with IMC-Si has been successfully demonstrated for the first time as a viable solution to meeting thermal, in addition to electrical, performance requirements for increasingly demanding HPC/AI applications."
+  },
+  {
+    "key": "data_centers_prosumers",
+    "target_title": "A review of data centers as prosumers in district energy systems: Renewable energy integration and waste heat reuse for district heating",
+    "matched": true,
+    "tried_titles": [
+      "A review of data centers as prosumers in district energy systems: Renewable energy integration and waste heat reuse for district heating"
+    ],
+    "eid": "2-s2.0-85075714407",
+    "doi": "10.1016/j.apenergy.2019.114109",
+    "title": "A review of data centers as prosumers in district energy systems: Renewable energy integration and waste heat reuse for district heating",
+    "year": "2020",
+    "source": "Applied Energy",
+    "citedby_count": "366",
+    "creator": "Huang P.",
+    "abstract": "As large energy prosumers in district energy systems, on the one hand, data centers consume a large amount of electricity to ensure the Information Technologies (IT) facilities, ancillary power supply and cooling systems work properly; on the other hand, data centers produce a large quantity of waste heat due to the high heat dissipation rates of the IT facilities. To date, a systematic review of data centers from the perspective of energy prosumers, which considers both integration of the upstream green energy supply and downstream waste heat reuse, is still lacking. As a result, the potentials for improving data centers’ performances are limited due to a lack of global optimization of the upstream renewable energy integration and downstream waste heat utilization. This study is intended to fill in this gap and provides such a review. In this regard, the advancements in different cooling techniques, integration of renewable energy and advanced controls, waste heat utilization and connections for district heating, real projects, performance metrics and economic, energy and environmental analyses are reviewed. Based on the enormous amount of research on data centers in district energy systems, it has been found that: (1) global controls, which can manage the upstream renewable production, data centers’ operation and waste heat generation and downstream waste heat utilization are still lacking; (2) regional climate studies represent an effective way to find the optimal integration of renewable energy and waste heat recovery technologies for improving the data centers’ energy efficiency; (3) the development of global energy metrics will help to appropriately quantify the data center performances."
+  },
+  {
+    "key": "cooling_systems_survey",
+    "target_title": "A survey on data center cooling systems: Technology, power consumption modeling and control strategy optimization",
+    "matched": true,
+    "tried_titles": [
+      "A survey on data center cooling systems: Technology, power consumption modeling and control strategy optimization"
+    ],
+    "eid": "2-s2.0-85112255502",
+    "doi": "10.1016/j.sysarc.2021.102253",
+    "title": "A survey on data center cooling systems: Technology, power consumption modeling and control strategy optimization",
+    "year": "2021",
+    "source": "Journal of Systems Architecture",
+    "citedby_count": "301",
+    "creator": "Zhang Q.",
+    "abstract": "Data center is a fundamental infrastructure of computers and networking equipment to collect, store, process, and distribute huge amounts of data for a variety of applications such as Cyber–Physical–Social Systems, business enterprises and social networking. As the demands of remote data services keep increasing, both the workload of the data center and its power consumption are rapidly rising. An indispensable part of a data center is the cooling system which provides a suitable operation environment, and accounts for around 30% of the power consumption of the data center. Therefore, optimized energy management of data center's cooling system is a highly profitable research area. Generally, a cooling system is made up of a mechanical refrigeration sub-system and a terminal cooling sub-system. Heat generated during operation of the data center will be absorbed by the latter one, and transferred into the outdoor environment via the former one. Depending on the cooling principle, current cooling solutions can be classified into air-cooling, liquid-cooling or free cooling technology. Although air-cooling is widely used in most existing data centers, the other two solutions have attracted more interests due to their excellent cooling effectiveness and higher energy efficiencies. Among the different cooling equipment, the chillers and fans are the major power consumers of the entire cooling system. Therefore, modeling of their power consumption is important for energy management of the cooling system, which can be classified into mechanism-based methods and data-driven methods. Based on the aforementioned models, optimization strategies for the operation management of cooling equipment are proposed to reduce the power consumption of the cooling system, which mainly includes the model predictive control-based methods and reinforcement learning-based methods. This paper is an overview of the data center's cooling system, which mainly includes the mainstream cooling solutions, the power consumption modeling methods and the optimization control strategies. In addition, several current challenges and future work in the data center's cooling system are described."
+  },
+  {
+    "key": "immersion_cooling_review",
+    "target_title": "The immersion cooling technology: Current and future development in energy saving",
+    "matched": true,
+    "tried_titles": [
+      "The immersion cooling technology: Current and future development in energy saving"
+    ],
+    "eid": "2-s2.0-85127173360",
+    "doi": "10.1016/j.aej.2022.02.059",
+    "title": "The immersion cooling technology: Current and future development in energy saving",
+    "year": "2022",
+    "source": "Alexandria Engineering Journal",
+    "citedby_count": "183",
+    "creator": "Pambudi N.A.",
+    "abstract": "The world's energy consumption shows an increasing trend. Unfortunately, it is still dominated by the use of fossil energy. This condition results in concerns that an energy crisis will occur due to running out of non-renewable energy and an environmental crisis of global warming. One of the technology sectors that consumes a lot of energy is computer servers and data centers. This technology sector is growing rapidly due to the increasingly complex computing and larger data. One of the main causes of inefficiency in this technology is a decrease in performance due to an increase in temperature. Therefore, effective and efficient technology is needed to overcome the increasing operating temperature of computer servers and data centers. One of the most prominent cooling technologies to solve this problem is immersion colling. This method has developed in various types with their respective advantages and disadvantages according to application needs. Therefore, review literature is needed to comprehensively discuss the development of immersion cooling technology from the past until now and projected developments in the future. In more detail, this paper comprehensively compiles the latest findings of immersion cooling technology which includes an overview of the cooling system, history, implementation, construction type, and advantages."
+  }
+]

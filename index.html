@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 데이터센터와 냉각 기술 발전의 상관관계 연구</title>
+  <link rel="icon" type="image/webp" href="img/80logo.webp">
+  <link rel="stylesheet" href="assets/css/report.css">
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="spinner"></div>
+    <b>SciVal 기반 연구동향 보고서 구성 중</b>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="처음으로">
+      <img src="img/80logo.webp" alt="Dong-A University 80th anniversary logo">
+      <span>누구나 연구자</span>
+    </a>
+    <nav aria-label="보고서 섹션">
+      <a href="#background">배경</a>
+      <a href="#trend">동향</a>
+      <a href="#keyword">키워드</a>
+      <a href="#topic">토픽</a>
+      <a href="#collaboration">협업</a>
+      <a href="#cooling">냉각기술</a>
+      <a href="#papers">논문</a>
+      <a href="#outlook">전망</a>
+      <a href="#references">출처</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
+        <source src="img/ai_datacenter_cooling.mp4" type="video/mp4">
+      </video>
+      <div class="hero-copy">
+        <p class="eyebrow">학술정보서비스과 김세훈</p>
+        <h1><span>AI 데이터센터와</span><span>냉각 기술 발전의</span><span>상관관계 연구</span></h1>
+        <p>AI 연산 수요가 데이터센터의 전력·열 부하를 끌어올리면서 냉각 기술은 단순 설비가 아니라 전력효율, 입지, 탄소배출, 반도체 패키징, 산업 경쟁력을 결정하는 핵심 인프라로 재편되고 있다.</p>
+        <div id="heroChips" class="chips"></div>
+      </div>
+    </section>
+
+    <section id="overview" class="kpis" aria-label="핵심 지표"></section>
+
+    <section id="background" class="section intro">
+      <div class="section-head">
+        <p>Research Background</p>
+        <h2>왜 이 주제인가</h2>
+      </div>
+      <div id="backgroundVisuals" class="background-visual-grid"></div>
+      <div id="backgroundCards" class="intro-grid"></div>
+    </section>
+
+    <section id="trend" class="section">
+      <div class="section-head">
+        <p>SciVal Data Analysis</p>
+        <h2>연구량·영향력 추세</h2>
+      </div>
+      <div id="dataMethodCards" class="method-grid"></div>
+      <div class="dashboard">
+        <article class="panel wide">
+          <div class="panel-title">
+            <b>Scholarly Output & FWCI Trend</b>
+            <span>2020-Present, 2026년은 진행 중인 연도</span>
+          </div>
+          <svg id="trendChart" viewBox="0 0 980 430" role="img" aria-label="연도별 연구량과 FWCI 추세"></svg>
+        </article>
+        <article class="panel">
+          <div class="panel-title">
+            <b>Subject Area Share</b>
+            <span>다중 분류 기준</span>
+          </div>
+          <div id="subjectDonut" class="subject-wrap"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-title">
+            <b>Most Active Countries</b>
+            <span>국가별 연구 활동</span>
+          </div>
+          <div id="countryBars" class="bars"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-title">
+            <b>Leading Institutions</b>
+            <span>기관별 연구 성과</span>
+          </div>
+          <div id="institutionBars" class="bars"></div>
+        </article>
+      </div>
+      <div id="trendAnalysis" class="analysis-board"></div>
+    </section>
+
+    <section id="keyword" class="section">
+      <div class="section-head">
+        <p>Keyword Structure</p>
+        <h2>키워드 클라우드와 네트워크</h2>
+      </div>
+      <div class="keyword-grid">
+        <article class="panel cloud-panel">
+          <div class="panel-title">
+            <b>Keyword Cloud</b>
+            <span>빈도 기반, 큰 키워드가 상위 레이어</span>
+          </div>
+          <div id="wordCloud" class="wordcloud"></div>
+        </article>
+        <article class="panel network-panel">
+          <div class="panel-title">
+            <b>Keyword Network</b>
+            <span>동시출현·bigram 구조 재구성</span>
+          </div>
+          <svg id="keywordNetwork" viewBox="0 0 980 700" role="img" aria-label="키워드 네트워크"></svg>
+        </article>
+      </div>
+      <div id="keywordAnalysis" class="analysis-board" data-label="키워드 해석"></div>
+    </section>
+
+    <section id="topic" class="section">
+      <div class="section-head">
+        <p>Topic Prominence</p>
+        <h2>유망 토픽과 핵심 연구축</h2>
+      </div>
+      <div class="topic-layout">
+        <article class="panel wide">
+          <div class="panel-title">
+            <b>Topic Portfolio Map</b>
+            <span>x: Prominence · y: FWCI · size: Output</span>
+          </div>
+          <svg id="topicMap" viewBox="0 0 980 540" role="img" aria-label="토픽 포트폴리오 맵"></svg>
+        </article>
+        <article class="panel">
+          <div class="panel-title">
+            <b>Selected Topic</b>
+            <span>대표 주제 선정 근거</span>
+          </div>
+          <div id="selectedTopic" class="selected-topic"></div>
+        </article>
+      </div>
+      <div class="table-wrap">
+        <table id="topicTable"></table>
+      </div>
+      <div id="topicAnalysis" class="analysis-board" data-label="토픽 해석"></div>
+    </section>
+
+    <section id="collaboration" class="section">
+      <div class="section-head">
+        <p>Collaboration Analysis</p>
+        <h2>공동연구 구조와 영향력</h2>
+      </div>
+      <div class="collab-grid">
+        <article class="panel">
+          <div class="panel-title">
+            <b>Collaboration Type</b>
+            <span>Publication share & FWCI</span>
+          </div>
+          <div id="collabCards" class="donut-grid"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-title">
+            <b>Academic-Corporate Link</b>
+            <span>산학협력 비중</span>
+          </div>
+          <div id="industryCollab" class="industry-collab"></div>
+        </article>
+      </div>
+      <div class="table-wrap collaboration-table-wrap">
+        <table id="collaborationTable" class="collaboration-table"></table>
+      </div>
+      <div id="collabAnalysis" class="analysis-board" data-label="협업 해석"></div>
+    </section>
+
+    <section id="cooling" class="section">
+      <div class="section-head has-chip">
+        <p>Cooling Industry Map</p>
+        <h2>냉각 기술별 산업 구조 <span class="title-chip">by Gemini</span></h2>
+      </div>
+      <div id="industryTrendCards" class="industry-trend-grid"></div>
+      <div id="coolingCards" class="cooling-grid"></div>
+      <div id="techAnalysis" class="analysis-board" data-label="기술 해석"></div>
+    </section>
+
+    <section id="papers" class="section">
+      <div class="section-head has-chip">
+        <p>Representative Papers</p>
+        <h2>대표 논문 카드와 초록 해석 <span class="title-chip notebook">by NotebookLM</span></h2>
+      </div>
+      <div class="paper-toolbar">
+        <div id="paperTabs" class="tabs"></div>
+        <label class="search">
+          <img src="img/search-icon-02.png" alt="">
+          <input id="paperSearch" type="search" placeholder="논문 제목, 저자, 기술 키워드 검색">
+        </label>
+      </div>
+      <div id="paperList" class="paper-list"></div>
+      <div id="paperAnalysis" class="analysis-board" data-label="논문 해석"></div>
+    </section>
+
+    <section id="outlook" class="section">
+      <div class="section-head">
+        <p>Strategic Outlook</p>
+        <h2>종합 전망과 제안</h2>
+      </div>
+      <div id="outlookCards" class="outlook-grid"></div>
+      <div id="closingAnalysis" class="analysis-board" data-label="결론"></div>
+    </section>
+
+    <section id="references" class="section">
+      <div class="section-head">
+        <p>References</p>
+        <h2>참고문헌 및 출처</h2>
+      </div>
+      <div id="referenceSections" class="reference-sections"></div>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip-pop" role="tooltip"></div>
+  <div id="modalBackdrop" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="modalClose" type="button">닫기</button>
+      <h3 id="modalTitle"></h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/report-data.js"></script>
+  <script src="assets/js/report.js"></script>
+</body>
+</html>
